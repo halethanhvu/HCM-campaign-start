@@ -1,0 +1,5 @@
+Hello, this is line 1.
+42
+This is line 2.
+123 and some text
+And this is line 3 with number 456.
